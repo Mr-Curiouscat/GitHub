@@ -18,14 +18,14 @@ const skills=[
 function App(){return <main>
   <section className="hero" id="top">
     <div className="hero-media"><video autoPlay muted loop playsInline poster="/assets/hero.jpg"><source src="/assets/hero.mp4" type="video/mp4"/></video><div className="orb"/></div>
-    <nav><a className="brand" href="#top">NX<sup>®</sup></a><div className="navlinks"><a href="#about">关于</a><a href="#work">项目</a><a href="#ability">能力</a></div><a className="contact-pill" href="mailto:hello@designer.com">联系我 <ArrowUpRight size={17}/></a></nav>
-    <div className="hero-copy"><p className="eyebrow"><span/> VISUAL / AI / BRAND DESIGNER</p><h1>设计视觉，<br/>也设计<span>可能性。</span></h1><div className="hero-bottom"><p>以策略为起点，以视觉为语言。<br/>探索品牌、科技与新工具之间的表达边界。</p><a href="#work" className="circle-btn"><ArrowDownRight/></a></div></div>
+    <nav><a className="brand" href="#top">QJC<sup>®</sup></a><div className="navlinks"><a href="#about">关于</a><a href="#work">项目</a><a href="#ability">能力</a></div><a className="contact-pill" href="mailto:hello@designer.com">联系我 <ArrowUpRight size={17}/></a></nav>
+    <div className="hero-copy"><div className="hero-identity"><strong>邱家昌</strong><span>QIU JIACHANG</span></div><p className="eyebrow"><span/> VISUAL / AI / BRAND DESIGNER</p><h1>设计视觉，<br/>也设计<span>可能性。</span></h1><div className="hero-bottom"><p>视觉设计师 / AI 设计师 / 品牌设计师<br/>以策略为起点，以视觉为语言。</p><a href="#work" className="circle-btn"><ArrowDownRight/></a></div></div>
     <div className="scroll">SCROLL TO EXPLORE <i/></div>
   </section>
 
   <section className="about wrap" id="about"><div className="section-tag">[ 01 · ABOUT ]</div>
     <div className="about-grid"><div><h2>不止于“好看”，<br/>我更关心设计如何<br/><em>创造价值。</em></h2><div className="portrait"><div className="portrait-glow"/><span>AVAILABLE<br/>FOR SELECTED<br/>PROJECTS</span></div></div>
-      <div className="bio"><p className="lead">你好，我是一名视觉 / AI / 品牌设计师，专注于创造清晰、有力并具有前瞻性的视觉体验。</p><p>拥有广告公司与电商品牌的跨领域经验，参与 vivo、美的等品牌项目。擅长从复杂信息中提炼核心叙事，将策略、审美与新技术转化为令人印象深刻的作品。</p><div className="meta"><div><small>LOCATION</small><b>China · 中国</b></div><div><small>FOCUS</small><b>Brand / Keynote / AI</b></div><div><small>CONTACT</small><a href="mailto:hello@designer.com">hello@designer.com</a></div></div></div>
+      <div className="bio"><div className="bio-name"><small>ABOUT THE DESIGNER</small><h3>邱家昌 <span>QIU JIACHANG</span></h3></div><p className="lead">你好，我是邱家昌，一名视觉 / AI / 品牌设计师，专注于创造清晰、有力并具有前瞻性的视觉体验。</p><p>拥有广告公司与电商品牌的跨领域经验，参与 vivo、美的等品牌项目。擅长从复杂信息中提炼核心叙事，将策略、审美与新技术转化为令人印象深刻的作品。</p><div className="meta"><div><small>LOCATION</small><b>China · 中国</b></div><div><small>FOCUS</small><b>Brand / Keynote / AI</b></div><div><small>CONTACT</small><a href="mailto:hello@designer.com">hello@designer.com</a></div></div></div>
     </div>
     <div className="stats"><div><b>06<sup>+</sup></b><span>年设计经验</span></div><div><b>40<sup>+</sup></b><span>品牌项目</span></div><div><b>20<sup>+</sup></b><span>大型发布会</span></div><div><b>∞</b><span>保持好奇</span></div></div>
   </section>
